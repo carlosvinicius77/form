@@ -1,0 +1,110 @@
+/* Estilos básicos para o formulário de login */
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+body {
+  background: linear-gradient(to right, #000000, #020617, #ea580c);
+  color: #ffffff;
+  scroll-behavior: smooth;
+}
+
+h1 {
+  text-align: center;
+  color: #ffffff;
+  font-family: cursive;
+}
+
+form {
+  background-color: #ffffff10;
+  width: 350px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #fcfcfc;
+  cursor: pointer;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 15px;
+  border: 1px solid #000000;
+  border-radius: 3px;
+  box-sizing: border-box;
+}
+
+input[type="submit"] {
+  width: 100%;
+  background-color: #000000;
+  color: rgb(0, 0, 0);
+  padding: 10px 0;
+  transition: all 0.3s;
+  cursor: pointer;
+  background: rgb(255, 255, 255);
+  font-size: 1.2em;
+  font-weight: 550;
+  border-radius: 15px;
+}
+input[type="submit"]:hover {
+  background: #e46803;
+  color: rgb(0, 0, 0);
+  font-size: 1.3em;
+}
+
+label input[type="checkbox"] {
+  margin-right: 8px;
+  vertical-align: middle;
+  cursor: pointer;
+  color: #020617;
+}
+p {
+  text-align: center;
+  margin-top: 15px;
+}
+
+p a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  margin: 0 8px;
+}
+p a:hover {
+  text-decoration: underline;
+  color: rgb(255, 102, 0);
+}
+
+body {
+  background: linear-gradient(to right, #414141, #000000, #ff7300);
+  background-size: 400% 400%;
+  animation: gradient 10s ease infinite;
+}
+@keyframes gradient {
+  0% {
+    background-position: 00% 50%;
+  }
+  50% {
+    background-position: 70% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
